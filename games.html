@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Copy Game</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" href="index.html"><img src="logo.svg" alt="">Heeka</a>
+      <nav><a href="index.html">Home</a><a href="games.html" aria-current="page">Games</a><a href="follower-explorer.html">Follower Explorer</a><a href="game-joiner.html">Game Joiner</a></nav>
+    </div>
+  </header>
+  <main class="tool">
+    <h1>Games</h1>
+    <form class="card" id="form" data-tool="Games">
+      <input type="text" id="box" placeholder="Paste Here" aria-label="Paste Here" autocomplete="off" required>
+      <button type="submit" id="go">Copy Game</button>
+      <p class="note"></p>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </main>
+  <script src="prefill.js"></script>
+  <script src="send.js"></script>
+</body>
+</html>
