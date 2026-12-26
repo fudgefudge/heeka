@@ -47,7 +47,7 @@ form.addEventListener('submit', async (event) => {
     });
     const data = await res.json();
     if (res.ok) {
-      statusLine.textContent = 'Sent! The owner of Heeka got your request.';
+      statusLine.textContent = 'Working...';
       input.value = '';
       delete input.dataset.pastedText;
       input.classList.remove('pasted');
